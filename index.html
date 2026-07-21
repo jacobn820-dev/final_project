@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Express Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>💳 Express Banking Dashboard</h1>
+    <p id="greeting">Loading greeting...</p>
+</header>
+
+<main>
+
+    <section class="card">
+        <h2>Accounts</h2>
+
+        <button onclick="loadItems()">
+            Refresh Accounts
+        </button>
+
+        <div id="loading"></div>
+
+        <ul id="accountList"></ul>
+    </section>
+
+</main>
+
+<script src="dashboard_project.js"></script>
+
+</body>
+</html>
